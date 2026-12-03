@@ -1,8 +1,5 @@
 # Bant-Lead-Scorer-and-Router
-This is a no code Zapier workflow that scores inbound leads with BANT, labels them Hot, Warm, or Cold, and routes each to the right follow-up.
-
-# BANT Lead Scorer and Router
-A no-code Zapier workflow that scores every inbound lead using the BANT framework, labels it Hot, Warm, or Cold, logs it, and sends it down the right follow-up path automatically.
+This is a no code Zapier workflow that scores inbound leads with BANT, labels them Hot, Warm, or Cold, and routes each to the right follow-up path automatically.
 
 ## The problem
 Businesses get form submissions from people at very different stages. Reading each one by hand is slow and inconsistent, so the best leads wait while time goes to weak ones. This workflow scores every lead the same way and decides who gets human attention.
